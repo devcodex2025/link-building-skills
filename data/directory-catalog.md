@@ -287,7 +287,7 @@ These were marked as alive, open-form, no-login, no-badge, and free by the sourc
 | 223 | Built At Lightspeed | Design gallery | 52 | https://www.builtatlightspeed.com |
 | 224 | Huzzler | Startup / product directory | 52 | https://huzzler.so/ |
 | 225 | Launch trylaunch | Startup / product directory | 52 | https://trylaunch.ai/ |
-| 226 | RankInPublic | Startup / product directory | 52 | https://rankinpublic.xyz/ |
+| 226 | RankInPublic | Startup / product directory (keyless Agent API `POST /api/agent/submit`, `/llms.txt`, free badge/social dofollow) | 55 | https://rankinpublic.xyz/agents |
 | 227 | Shipybara | Startup / product directory | 52 | https://shipybara.com/ |
 | 228 | Built In | Press / publication | 52 | https://builtin.com/expert-contributors |
 | 229 | DevPost | Developer-tools channel | 52 | http://devpost.com/software |
